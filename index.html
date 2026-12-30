@@ -32,7 +32,7 @@ html{scroll-behavior:smooth}
 @keyframes pop{from{opacity:0; transform:scale(0)}to{opacity:1; transform:scale(1)}}
 .glow{position:absolute; left:var(--mx,72%); top:var(--my,38%); width:560px; height:560px; margin:-280px 0 0 -280px; border-radius:50%; background:radial-gradient(circle, rgba(217,101,59,.30), rgba(217,101,59,0) 66%); mix-blend-mode:screen; pointer-events:none; transition:left .35s ease-out, top .35s ease-out}
 .way{all:unset; box-sizing:border-box; cursor:pointer; flex:1 1 300px; border-top:1px solid #10291F; padding-top:24px; display:flex; flex-direction:column; gap:8px; position:relative; opacity:.85; transition:opacity .35s ease}
-.wv{width:100%; height:auto; display:block; margin-top:18px}
+.wv{width:100%; height:auto; display:block; margin-top:12px}
 .way::before{content:""; position:absolute; left:0; top:-2px; height:3px; width:0; background:#D9653B; transition:width .45s cubic-bezier(.2,.7,.2,1)}
 .way:focus-visible{outline:2px solid #B4491C; outline-offset:6px}
 [data-sel="0"] .w0,[data-sel="1"] .w1,[data-sel="2"] .w2{opacity:1}
@@ -69,7 +69,7 @@ textarea.fi{min-height:120px; white-space:pre-wrap; overflow-wrap:anywhere; resi
 .js .rv.in{opacity:1; transform:none}
 .js .zoom img{transform:scale(1.1); transition:transform 2.8s cubic-bezier(.2,.7,.2,1)}
 .js .zoom.in img{transform:scale(1)}
-@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}.kb,.rise,.draw,.pop,.flow,.det{animation:none}.draw{stroke-dasharray:none}.glow,.btn,.btn .ar,.way,.wv{width:100%; height:auto; display:block; margin-top:18px}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}.kb,.rise,.draw,.pop,.flow,.det{animation:none}.draw{stroke-dasharray:none}.glow,.btn,.btn .ar,.way,.wv{width:100%; height:auto; display:block; margin-top:12px}
 .way::before{transition:none}}
 </style>
 </head>
@@ -108,7 +108,6 @@ textarea.fi{min-height:120px; white-space:pre-wrap; overflow-wrap:anywhere; resi
 <button type="button" class="way w0" data-way="0">
 <span style="font-family: 'Jost', Arial, sans-serif; font-size: 16px; letter-spacing: 3px; color: #B4491C">01</span>
 <span style="font-family: 'Jost', Arial, sans-serif; font-weight: 400; font-size: clamp(26px, 3.2vw, 38px); line-height: 1.15; color: #10291F">Build a New Concept</span>
-<span style="font-size: clamp(17px, 1.6vw, 19px); line-height: 1.5; color: #3B4A42; padding-top: 6px">From idea to operation - We design and launch a new ‘AI-Native’ business with you.</span>
 <svg class="wv" aria-hidden="true" viewBox="0 0 480 200" fill="none"><rect width="480" height="200" rx="10" fill="#EAE6DB"/>
 <rect x="40" y="122" width="34" height="34" rx="5" fill="none" stroke="#10291F" stroke-width="1.5" stroke-dasharray="4 4"/><rect x="82" y="122" width="34" height="34" rx="5" fill="#10291F" stroke="#10291F" stroke-width="1.5"/><rect x="124" y="122" width="34" height="34" rx="5" fill="#10291F" stroke="#10291F" stroke-width="1.5"/>
 <rect x="82" y="80" width="34" height="34" rx="5" fill="none" stroke="#10291F" stroke-width="1.5" stroke-dasharray="4 4"/><rect x="124" y="80" width="34" height="34" rx="5" fill="#10291F" stroke="#10291F" stroke-width="1.5"/>
@@ -118,11 +117,11 @@ textarea.fi{min-height:120px; white-space:pre-wrap; overflow-wrap:anywhere; resi
 <path d="M290 166 H444" stroke="#10291F" stroke-width="1.5" stroke-linecap="round"/>
 <path d="M290 152 C340 150 380 122 436 52" stroke="#10291F" stroke-width="1.5" stroke-linecap="round"/>
 <circle cx="436" cy="52" r="16" stroke="#D9653B" stroke-opacity=".35" stroke-width="1.5"/><circle cx="436" cy="52" r="7" fill="#D9653B"/></svg>
+<span style="font-size: clamp(17px, 1.6vw, 19px); line-height: 1.5; color: #3B4A42; padding-top: 12px">From idea to operation - We design and launch a new ‘AI-Native’ business with you.</span>
 </button>
 <button type="button" class="way w1" data-way="1">
 <span style="font-family: 'Jost', Arial, sans-serif; font-size: 16px; letter-spacing: 3px; color: #B4491C">02</span>
 <span style="font-family: 'Jost', Arial, sans-serif; font-weight: 400; font-size: clamp(26px, 3.2vw, 38px); line-height: 1.15; color: #10291F">Transform an Existing Business</span>
-<span style="font-size: clamp(17px, 1.6vw, 19px); line-height: 1.5; color: #3B4A42; padding-top: 6px">We find opportunities within your current operations, and deliver the change to unlock business value.</span>
 <svg class="wv" aria-hidden="true" viewBox="0 0 480 200" fill="none"><rect width="480" height="200" rx="10" fill="#EAE6DB"/>
 <rect x="40" y="38" width="34" height="34" rx="5" fill="none" stroke="#10291F" stroke-width="1.5"/><rect x="82" y="38" width="34" height="34" rx="5" fill="#D9653B" stroke="#D9653B" stroke-width="1.5"/><rect x="124" y="38" width="34" height="34" rx="5" fill="none" stroke="#10291F" stroke-width="1.5"/><rect x="166" y="38" width="34" height="34" rx="5" fill="none" stroke="#10291F" stroke-width="1.5"/><rect x="40" y="80" width="34" height="34" rx="5" fill="none" stroke="#10291F" stroke-width="1.5"/><rect x="82" y="80" width="34" height="34" rx="5" fill="none" stroke="#10291F" stroke-width="1.5"/><rect x="124" y="80" width="34" height="34" rx="5" fill="none" stroke="#10291F" stroke-width="1.5"/><rect x="166" y="80" width="34" height="34" rx="5" fill="#D9653B" stroke="#D9653B" stroke-width="1.5"/><rect x="40" y="122" width="34" height="34" rx="5" fill="#D9653B" stroke="#D9653B" stroke-width="1.5"/><rect x="82" y="122" width="34" height="34" rx="5" fill="none" stroke="#10291F" stroke-width="1.5"/><rect x="124" y="122" width="34" height="34" rx="5" fill="none" stroke="#10291F" stroke-width="1.5"/><rect x="166" y="122" width="34" height="34" rx="5" fill="none" stroke="#10291F" stroke-width="1.5"/>
 <path d="M226 100 H262 M254 92 L262 100 L254 108" stroke="#10291F" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -130,6 +129,7 @@ textarea.fi{min-height:120px; white-space:pre-wrap; overflow-wrap:anywhere; resi
 <path d="M290 148 C340 146 380 120 436 52" stroke="#10291F" stroke-width="1.5" stroke-linecap="round"/>
 <path d="M290 148 C350 148 400 144 436 138" stroke="#10291F" stroke-opacity=".35" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="4 4"/>
 <circle cx="436" cy="52" r="16" stroke="#D9653B" stroke-opacity=".35" stroke-width="1.5"/><circle cx="436" cy="52" r="7" fill="#D9653B"/></svg>
+<span style="font-size: clamp(17px, 1.6vw, 19px); line-height: 1.5; color: #3B4A42; padding-top: 12px">We find opportunities within your current operations, and deliver the change to unlock business value.</span>
 </button>
 </div>
 </section>
