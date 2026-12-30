@@ -1,217 +1,192 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Arc Growth Ventures</title>
-<meta name="description" content="Arc Growth Ventures helps build and redesign business operations using advanced technologies such as AI and robotics.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Crect width='120' height='120' rx='24' fill='%2310291F'/%3E%3Cpath d='M26 94 A68 68 0 0 0 94 26' stroke='%23F4F2EC' stroke-width='10' stroke-linecap='round' fill='none'/%3E%3Ccircle cx='94' cy='25' r='9' fill='%23D9653B'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@300..700&family=DM+Sans:opsz,wght@9..40,400..700&display=swap">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Arc Growth Ventures — The next operating system</title>
+<meta name="description" content="Arc Growth Ventures builds and redesigns business operations with AI, robotics and intelligent systems.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&family=DM+Mono:wght@400;500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
 <style>
-body{margin:0}
-a{color:inherit}
-html{scroll-behavior:smooth}
-@media (max-width: 700px){.nl{display:none}}
-.btn{transition:transform .25s ease, background-color .25s ease}
-.btn .ar{display:inline-block; margin-left:10px; transition:transform .25s ease}
-.btn:hover{transform:translateY(-2px)}
-.btn:hover .ar{transform:translateX(5px)}
-.nl{position:relative}
-.nl::after{content:""; position:absolute; left:0; right:100%; bottom:8px; height:1px; background:#D9653B; transition:right .3s ease}
-.nl:hover::after{right:0}
-.kb{animation:kb 36s ease-in-out infinite alternate}
-@keyframes kb{from{transform:scale(1)}to{transform:scale(1.09) translate(-1.5%,1%)}}
-.rise{animation:rise 1s cubic-bezier(.2,.7,.2,1) both}
-.d1{animation-delay:.15s}.d2{animation-delay:.35s}.d3{animation-delay:.55s}.d4{animation-delay:.75s}
-@keyframes rise{from{opacity:0; transform:translateY(26px)}to{opacity:1; transform:none}}
-.draw{stroke-dasharray:1; animation:draw 2.6s .4s cubic-bezier(.4,0,.2,1) both}
-@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
-.pop{animation:pop .6s 2.7s both}
-@keyframes pop{from{opacity:0; transform:scale(0)}to{opacity:1; transform:scale(1)}}
-.glow{position:absolute; left:var(--mx,72%); top:var(--my,38%); width:560px; height:560px; margin:-280px 0 0 -280px; border-radius:50%; background:radial-gradient(circle, rgba(217,101,59,.30), rgba(217,101,59,0) 66%); mix-blend-mode:screen; pointer-events:none; transition:left .35s ease-out, top .35s ease-out}
-.way{all:unset; box-sizing:border-box; cursor:pointer; flex:1 1 300px; border-top:1px solid #10291F; padding-top:24px; display:flex; flex-direction:column; gap:8px; position:relative; opacity:.85; transition:opacity .35s ease}
-.wv{width:100%; height:auto; display:block; margin-top:12px}
-.way::before{content:""; position:absolute; left:0; top:-2px; height:3px; width:0; background:#D9653B; transition:width .45s cubic-bezier(.2,.7,.2,1)}
-.way:focus-visible{outline:2px solid #B4491C; outline-offset:6px}
-[data-sel="0"] .w0,[data-sel="1"] .w1,[data-sel="2"] .w2{opacity:1}
-[data-sel="0"] .w0::before,[data-sel="1"] .w1::before,[data-sel="2"] .w2::before{width:100%}
-.det{display:none; animation:rise .5s both}
-[data-sel="0"] .t0,[data-sel="1"] .t1,[data-sel="2"] .t2{display:block}
-.sec{border:1px solid rgba(169,191,177,.5); border-radius:999px; padding:8px 18px; font-size:15px; color:#F4F2EC; transition:background-color .25s ease, border-color .25s ease, transform .25s ease}
-.sec:hover{background:#D9653B; border-color:#D9653B; transform:translateY(-2px)}
-.tiles{list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(auto-fill, minmax(min(100%, 150px), 1fr)); gap:12px}
-@media (min-width: 760px){.tiles{grid-template-columns:repeat(4, 1fr); gap:16px}}
-.tile{position:relative; aspect-ratio:4/5; overflow:hidden; border-radius:6px; background:#1B3A2D}
-.tile img{display:block; width:100%; height:100%; object-fit:cover; transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
-.tile:hover img{transform:scale(1.07)}
-.tile::after{content:""; position:absolute; inset:45% 0 0 0; background:linear-gradient(rgba(16,41,31,0), rgba(16,41,31,.88)); pointer-events:none}
-.tile span{position:absolute; left:16px; right:16px; bottom:14px; z-index:1; font-family:'Jost','Century Gothic',sans-serif; font-size:clamp(17px, 1.8vw, 22px); line-height:1.15; color:#F4F2EC}
-.tile.more::after{display:none}
-.tile.more span{position:static; font-size:inherit}
-.tile.more a{position:absolute; inset:0; display:flex; align-items:flex-end; padding:14px 16px; box-sizing:border-box; font-family:'Jost','Century Gothic',sans-serif; font-size:clamp(17px, 1.8vw, 22px); color:#F4F2EC; text-decoration:none; border:1px solid rgba(169,191,177,.5); border-radius:6px; transition:background-color .3s ease, border-color .3s ease}
-.tile.more a:hover{background:#D9653B; border-color:#D9653B; color:#14211B}
-.tile.more .ar{display:inline-block; margin-left:10px; transition:transform .25s ease}
-.tile.more a:hover .ar{transform:translateX(5px)}
-.fl{display:flex; flex-direction:column; gap:8px; font-size:13px; letter-spacing:2px; text-transform:uppercase; color:#A9BFB1}
-.fi{all:unset; box-sizing:border-box; width:100%; min-height:48px; padding:10px 0; border-bottom:1px solid rgba(169,191,177,.55); font-family:'DM Sans',Arial,sans-serif; font-size:18px; letter-spacing:0; text-transform:none; color:#F4F2EC; transition:border-color .25s ease}
-textarea.fi{min-height:120px; white-space:pre-wrap; overflow-wrap:anywhere; resize:vertical}
-.fi:focus{border-bottom-color:#D9653B; box-shadow:0 1px 0 #D9653B}
-.cf button.btn:focus-visible{outline:2px solid #F4F2EC; outline-offset:4px}
-.cf[data-busy] button{opacity:.6; pointer-events:none}
-.tech .more{opacity:0; transform:translateY(8px); transition:opacity .35s ease, transform .35s ease}
-.tech:hover .more,.tech:focus-within .more{opacity:1; transform:none}
-@media (hover: none){.tech .more{opacity:1; transform:none}}
-.flow{stroke-dasharray:.1 64; animation:flow 2.4s linear infinite}
-@keyframes flow{from{stroke-dashoffset:0}to{stroke-dashoffset:-64.1}}
-.js .rv{opacity:0; transform:translateY(22px); transition:opacity .9s ease, transform .9s cubic-bezier(.2,.7,.2,1)}
-.js .rv.in{opacity:1; transform:none}
-.js .zoom img{transform:scale(1.1); transition:transform 2.8s cubic-bezier(.2,.7,.2,1)}
-.js .zoom.in img{transform:scale(1)}
-@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}.kb,.rise,.draw,.pop,.flow,.det{animation:none}.draw{stroke-dasharray:none}.glow,.btn,.btn .ar,.way,.way::before{transition:none}}
-</style>
-</head>
+:root{--ink:#10291F;--paper:#F4F2EC;--lime:#D9653B;--muted:#A9BFB1;--line:#3B4A42;--orange:#D9653B}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--ink);color:var(--paper);font-family:'DM Sans',Arial,sans-serif}a{color:inherit;text-decoration:none}.mono{font:11px 'DM Mono',monospace;letter-spacing:.12em;text-transform:uppercase}.wrap{width:min(1240px,calc(100% - 56px));margin:auto}
+nav{height:88px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{display:flex;align-items:center;gap:12px;font-weight:700;letter-spacing:-.045em;font-size:18px}.brand-mark{width:34px;height:34px;flex:none}.brand-name{display:inline-flex;align-items:baseline;gap:7px}.brand-name span{font-weight:400;color:var(--muted);letter-spacing:.02em;font-size:12px}.navlinks{display:flex;gap:34px;color:#C9D6CE;font-size:13px}.navlinks a:hover{color:var(--lime)}.navcta{border:1px solid #64715e;border-radius:30px;padding:12px 18px;font-size:12px}.navcta:hover{background:var(--lime);color:var(--ink);border-color:var(--lime)}
+.hero{--mx:50%;--my:50%;min-height:720px;padding:90px 0 72px;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between}.hero:before{content:"";position:absolute;width:660px;height:660px;border:1px solid #3B4A42;border-radius:50%;right:-100px;top:60px;box-shadow:0 0 0 70px #101411,0 0 0 71px #1B3A2D,0 0 0 145px #101411,0 0 0 146px #1B3A2D}.hero:after{content:"";position:absolute;width:430px;height:430px;border-radius:50%;right:20px;top:175px;background:radial-gradient(circle at 35% 30%,#d7ff8a 0,#82ad42 12%,#1B3A2D 42%,#10291F 68%,transparent 70%);filter:blur(1px);opacity:.9}.hero{background:radial-gradient(520px circle at var(--mx) var(--my),#d9653b12,transparent 65%)}.orbit{position:absolute;z-index:1;right:70px;top:240px;width:330px;height:330px;border:1px solid #c8f16955;border-radius:50%;transform:rotate(-24deg) scaleY(.35)}.orbit:after{content:"";position:absolute;left:48%;top:-7px;width:14px;height:14px;background:var(--orange);border-radius:50%;box-shadow:0 0 28px var(--orange)}.hero-copy{position:relative;z-index:2;max-width:760px}.eyebrow{color:var(--lime);margin:0 0 32px}.hero h1{font-family:'Jost',sans-serif;font-size:clamp(58px,9.5vw,132px);line-height:.91;letter-spacing:-.075em;margin:0;font-weight:600}.hero h1 em{font-style:normal;color:var(--lime)}.hero-sub{font-size:clamp(17px,1.7vw,21px);line-height:1.6;color:#C9D6CE;max-width:480px;margin:34px 0 30px}.action{display:inline-flex;align-items:center;gap:35px;background:var(--lime);color:var(--ink);padding:17px 20px 17px 24px;border-radius:3px;font-size:13px;font-weight:800;transition:.25s}.action span{font-size:20px}.action:hover{transform:translateY(-4px);box-shadow:8px 8px 0 var(--orange)}.hero-foot{position:relative;z-index:2;display:flex;justify-content:space-between;align-items:end;color:#A9BFB1}.hero-foot strong{color:var(--paper);font-size:12px;font-weight:500}.scroll{display:flex;align-items:center;gap:12px}.scroll:before{content:"";width:46px;height:1px;background:var(--lime)}
+.ticker{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:18px 0;overflow:hidden;color:#A9BFB1}.ticker-in{display:flex;justify-content:space-between;gap:24px;white-space:nowrap}.ticker b{color:var(--lime);font-weight:500}
+.section{padding:130px 0}.section-head{display:grid;grid-template-columns:1fr 1.1fr;gap:60px;margin-bottom:66px}.kicker{color:var(--lime);margin:8px 0}.section h2{font-family:'Jost',sans-serif;font-size:clamp(42px,6vw,76px);line-height:.98;letter-spacing:-.065em;font-weight:600;margin:0}.intro{color:#A9BFB1;max-width:430px;line-height:1.7;font-size:16px;align-self:end}.methods{display:grid;grid-template-columns:repeat(2,1fr);border-top:1px solid var(--line)}.method{padding:30px 38px 40px 0;border-bottom:1px solid var(--line);min-height:310px;position:relative}.method:nth-child(odd){border-right:1px solid var(--line)}.method:nth-child(even){padding-left:38px}.num{color:var(--lime);font:12px 'DM Mono';display:block;margin-bottom:62px}.method h3{font-size:clamp(24px,3vw,36px);letter-spacing:-.05em;margin:0 0 16px}.method p{color:#A9BFB1;line-height:1.7;max-width:440px;margin:0}.method .arrow{position:absolute;right:24px;top:25px;color:#62715f;font-size:24px}
+.sectors{background:var(--paper);color:var(--ink);padding:120px 0}.sectors .kicker{color:#B4491C}.sector-top{display:flex;justify-content:space-between;align-items:end;margin-bottom:58px}.sector-top h2{max-width:660px}.sector-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.sector{min-height:210px;background:#EAE6DB;padding:20px;display:flex;flex-direction:column;justify-content:space-between;transition:.3s;position:relative;overflow:hidden}.sector:nth-child(2n){background:#E6DED0}.sector:hover,.sector:focus-visible{background:var(--lime);transform:translateY(-5px);outline:none}.sector{cursor:pointer}.sector .sector-detail{font-size:12px;line-height:1.55;font-weight:400;letter-spacing:0;max-width:100%;max-height:0;opacity:0;overflow:hidden;transition:max-height .35s ease,opacity .3s ease,margin .3s ease}.sector.is-open .sector-detail{max-height:100px;opacity:1;margin-top:12px}.sector.is-open:after{content:'−'}.sector .n{font:11px 'DM Mono';color:#56635B}.sector strong{font-size:20px;letter-spacing:-.05em;max-width:130px}.sector:after{content:"↗";font-size:25px;align-self:flex-end;color:#56635B}
+.manifesto{padding:140px 0;display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}.manifesto-art{aspect-ratio:1;background:radial-gradient(circle at 50% 50%,#c8f169 0 2%,transparent 2.5%),repeating-radial-gradient(circle at 50% 50%,transparent 0 38px,#526047 39px 40px,transparent 41px 76px),linear-gradient(135deg,#1b2b20,#101411);position:relative;overflow:hidden}.manifesto-art:before{content:"ARC / 01";position:absolute;left:24px;top:24px;color:var(--lime);font:11px 'DM Mono';letter-spacing:.14em}.pov-art{transition:transform .2s ease}.manifesto-art:after{content:"";position:absolute;width:70%;height:70%;left:15%;top:15%;border:1px solid var(--lime);transform:rotate(45deg);box-shadow:0 0 60px #D9653B22}.manifesto h2{font-family:'Jost',sans-serif;font-size:clamp(40px,5vw,64px);line-height:1;letter-spacing:-.06em;margin:0 0 26px}.manifesto p{color:#A9BFB1;line-height:1.8;font-size:16px}.manifesto .mono{color:var(--lime)}
+.contact{background:var(--lime);color:var(--paper);padding:110px 0}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:90px}.contact h2{font-family:'Jost',sans-serif;font-size:clamp(54px,8vw,100px);line-height:.9;letter-spacing:-.07em;margin:18px 0 28px}.contact-copy p{max-width:360px;line-height:1.7}.contact-copy a{border-bottom:1px solid rgba(244,242,236,.65)}.form{display:grid;grid-template-columns:1fr 1fr;gap:24px}.field{display:flex;flex-direction:column;gap:10px;font:11px 'DM Mono';text-transform:uppercase;letter-spacing:.12em}.field.full{grid-column:1/-1}.field input,.field textarea{background:transparent;border:0;border-bottom:1px solid rgba(244,242,236,.55);padding:12px 0;font:16px 'DM Sans';color:var(--ink);outline:none}.field input:focus,.field textarea:focus{border-color:var(--ink)}.field textarea{min-height:90px;resize:vertical}.send{grid-column:1/-1;border:0;background:var(--ink);color:var(--paper);padding:18px 22px;text-align:left;display:flex;justify-content:space-between;cursor:pointer;font-weight:700}.send:hover{background:#B4491C}.status{font:12px 'DM Mono';grid-column:1/-1}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}.reveal.in-view{opacity:1;transform:none}.method{cursor:pointer;transition:background .25s,padding .25s}.method:hover{background:#ffffff08;padding-left:14px}.method:focus-visible{outline:1px solid var(--lime);outline-offset:5px}.navlinks a[aria-current='location']{color:var(--lime)}.progress{position:fixed;z-index:20;left:0;top:0;height:3px;width:0;background:var(--orange);pointer-events:none}.menu-toggle{display:none;background:none;border:1px solid var(--line);color:var(--paper);padding:10px 12px;font:inherit}.toast{position:fixed;z-index:30;right:22px;bottom:22px;background:var(--paper);color:var(--ink);padding:16px 20px;box-shadow:0 12px 40px #0004;transform:translateY(20px);opacity:0;pointer-events:none;transition:.3s}.toast.show{opacity:1;transform:none}footer{padding:28px 0;color:#849082;font:11px 'DM Mono';display:flex;justify-content:space-between;gap:20px}
+@media(max-width:760px){.menu-toggle{display:block}.navlinks{display:none;position:absolute;z-index:10;top:71px;left:0;right:0;background:var(--ink);padding:22px 28px;border-bottom:1px solid var(--line);flex-direction:column;gap:22px}.navlinks.open{display:flex}.navcta{display:none}.wrap{width:min(100% - 36px,1240px)}nav{height:72px}.navlinks{display:none}.hero{min-height:680px;padding:75px 0 42px}.hero:before{width:430px;height:430px;right:-240px;top:220px}.hero:after{width:290px;height:290px;right:-100px;top:300px}.orbit{right:-100px;top:350px;width:240px;height:240px}.hero-foot{align-items:start;gap:24px;flex-direction:column}.ticker-in{justify-content:flex-start}.section,.sectors,.manifesto,.contact{padding:82px 0}.section-head,.manifesto,.contact-grid{grid-template-columns:1fr;gap:30px}.methods{grid-template-columns:1fr}.method,.method:nth-child(even){padding:26px 0 34px;border-right:0;min-height:260px}.num{margin-bottom:42px}.sector-top{display:block}.sector-grid{grid-template-columns:repeat(2,1fr)}.sector{min-height:160px;padding:15px}.sector strong{font-size:17px}.manifesto-art{max-width:480px}.form{grid-template-columns:1fr}.field.full{grid-column:auto}.send,.status{grid-column:auto}footer{flex-direction:column}}
+/* Responsive refinements: tablet, phone and compact-phone layouts */
+@media (max-width: 1024px) {
+  .wrap{width:calc(100% - 48px)}
+  .hero{min-height:650px}
+  .hero:before{right:-230px}
+  .hero:after{right:-105px}
+  .orbit{right:-70px}
+  .section-head{gap:36px}
+  .sector-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .contact-grid{gap:52px}
+}
+@media (max-width: 760px) {
+  html,body{max-width:100%;overflow-x:hidden}
+  .wrap{width:calc(100% - 40px)}
+  nav{height:70px;position:relative}
+  .brand{gap:9px;font-size:16px}
+  .brand-mark{width:30px;height:30px}
+  .brand-name span{font-size:10px}
+  .menu-toggle{display:block;min-height:42px;padding:9px 12px;font-size:11px;letter-spacing:.08em;touch-action:manipulation}
+  .navlinks{display:none;position:absolute;z-index:25;top:calc(100% + 1px);left:-20px;right:-20px;padding:22px 20px 26px;background:var(--ink);border-bottom:1px solid var(--line);flex-direction:column;gap:0;box-shadow:0 18px 30px #0003}
+  .navlinks.open{display:flex}
+  .navlinks a{padding:15px 0;font-size:16px;border-bottom:1px solid #3B4A42}
+  .navlinks a:last-child{border-bottom:0}
+  .navcta{display:none}
+  .hero{min-height: min(720px, calc(100svh - 70px));min-height:max(590px,calc(100svh - 70px));padding:72px 0 34px}
+  .hero-copy{max-width:100%}
+  .eyebrow{margin-bottom:24px;font-size:10px}
+  .hero h1{font-size:clamp(56px,12.5vw,92px);line-height:.94;overflow-wrap:normal}
+  .hero-sub{font-size:16px;line-height:1.55;max-width:390px;margin:25px 0}
+  .action{padding:15px 17px 15px 19px;gap:22px;min-height:50px}
+  .hero:before{width:380px;height:380px;right:-250px;top:250px;box-shadow:0 0 0 42px #101411,0 0 0 43px #1B3A2D,0 0 0 88px #101411,0 0 0 89px #1B3A2D}
+  .hero:after{width:255px;height:255px;right:-145px;top:320px}
+  .orbit{width:220px;height:220px;right:-120px;top:370px}
+  .hero-foot{align-items:flex-start;gap:16px;flex-direction:column;font-size:10px}
+  .ticker{padding:15px 0}.ticker-in{justify-content:flex-start;gap:22px;font-size:10px}
+  .section,.sectors,.manifesto,.contact{padding:76px 0}
+  .section-head,.manifesto,.contact-grid{grid-template-columns:1fr;gap:25px;margin-bottom:42px}
+  .section h2{font-size:clamp(42px,10vw,64px)}
+  .intro{font-size:15px;line-height:1.65}
+  .methods{grid-template-columns:1fr}
+  .method,.method:nth-child(even){padding:25px 0 30px;border-right:0;min-height:0}
+  .method:nth-child(odd){border-right:0}
+  .num{margin-bottom:34px}
+  .method h3{font-size:27px;max-width:95%}
+  .method .arrow{right:4px;top:22px}
+  .sector-top{display:block;margin-bottom:34px}
+  .sector-top .intro{margin-top:22px}
+  .sector-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  .sector{min-height:164px;padding:14px;min-width:0}
+  .sector .n{font-size:9px;letter-spacing:.04em}
+  .sector strong{font-size:clamp(16px,4vw,20px);overflow-wrap:anywhere}
+  .sector .sector-detail{font-size:11px}
+  .sector.is-open .sector-detail{max-height:150px}
+  .manifesto{gap:34px}
+  .manifesto-art{width:100%;max-width:none;aspect-ratio:1.08}
+  .manifesto h2{font-size:clamp(39px,9vw,58px)}
+  .manifesto p{font-size:15px}
+  .contact-grid{gap:38px;margin-bottom:0}
+  .contact h2{font-size:clamp(56px,13vw,82px)}
+  .contact-copy p{font-size:15px}
+  .form{grid-template-columns:1fr;gap:22px}
+  .field,.field.full{grid-column:1}
+  .field input,.field textarea{font-size:16px;min-height:42px;border-radius:0}
+  .field textarea{min-height:110px}
+  .send,.status{grid-column:1}
+  .send{min-height:54px;align-items:center}
+  footer{padding:25px 0 30px;flex-direction:column;gap:12px;font-size:10px}
+  .toast{left:16px;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));text-align:center}
+}
+@media (max-width: 390px) {
+  .wrap{width:calc(100% - 32px)}
+  .brand-name{display:block;line-height:1.05}
+  .brand-name span{display:block;font-size:9px;margin-top:3px}
+  .hero{padding-top:60px;min-height:570px}
+  .hero h1{font-size:clamp(52px,13vw,64px)}
+  .hero:before{right:-285px;top:270px}
+  .hero:after{right:-175px;top:335px}
+  .orbit{right:-145px;top:390px}
+  .sector-grid{grid-template-columns:1fr 1fr}
+  .sector{min-height:150px;padding:12px}
+  .sector strong{font-size:16px}
+  .contact h2{font-size:55px}
+}
+@media (hover:none) {
+  .method:hover{padding-left:0;background:transparent}
+  .sector:hover{transform:none}
+  .action:hover{transform:none;box-shadow:none}
+}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+
+/* Original Arc Growth Ventures hero artwork, retained from the supplied landing page. */
+.hero{background-color:#10291F;background-image:linear-gradient(90deg,rgba(16,41,31,.76) 0%,rgba(16,41,31,.42) 48%,rgba(16,41,31,.10) 100%),url("img/hero.jpg");background-size:cover;background-position:center center;background-repeat:no-repeat;}
+.hero:before,.hero:after,.hero .orbit{display:none}
+.hero-shade{position:absolute;inset:0;background:linear-gradient(0deg,rgba(16,41,31,.58),transparent 42%);pointer-events:none;z-index:0}
+.hero-copy,.hero-foot{z-index:2}
+.hero-sub{font-size:clamp(18px,2vw,24px);max-width:400px}
+@media(max-width:760px){.hero{background-position:58% center;min-height:max(590px,calc(100svh - 70px));}.hero:before,.hero:after{display:none}.hero-copy{max-width:90%}.hero h1{font-size:clamp(54px,12vw,86px)}.hero-sub{max-width:280px;font-size:17px}}
+
+
+/* Point of view and contact sections */
+.pov{background:var(--paper);color:var(--ink);padding:120px 0;border-top:1px solid rgba(16,41,31,.14)}
+.pov-grid{display:grid;grid-template-columns:minmax(0,440px) 1fr;gap:72px;align-items:center}
+.pov-art svg{display:block;width:100%;height:auto}
+.pov-kick{margin:0 0 18px;font-size:13px;letter-spacing:3px;text-transform:uppercase;color:#B4491C}
+.pov h2{font-family:'Jost',sans-serif;font-weight:400;font-size:clamp(34px,5vw,60px);line-height:1.05;margin:0 0 22px;color:var(--ink)}
+.pov-copy p:not(.pov-kick){margin:0 0 16px;font-size:17px;line-height:1.75;color:#3B4A42;max-width:560px}
+.contact2{background:var(--ink);color:var(--paper);padding:110px 0;border-top:1px solid var(--line)}
+.c2-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:80px;align-items:start}
+.contact2 h2{font-family:'Jost',sans-serif;font-weight:400;font-size:clamp(44px,7vw,88px);line-height:.98;margin:0 0 22px}
+.c2-copy p:not(.pov-kick){margin:0 0 18px;max-width:380px;font-size:17px;line-height:1.65;color:#C9D6CE}
+.c2-copy .c2-mail{font-size:16px;color:#A9BFB1}
+.c2-mail a{color:var(--paper);text-decoration:underline;text-underline-offset:4px}
+.contact2 .form{gap:24px 32px}
+.fl{display:flex;flex-direction:column;gap:8px;font-size:13px;letter-spacing:2px;text-transform:uppercase;color:#A9BFB1}
+.fl.full,.c2-send{grid-column:1/-1}
+.fi{all:unset;box-sizing:border-box;width:100%;min-height:48px;padding:10px 0;border-bottom:1px solid rgba(169,191,177,.55);font-family:'DM Sans',Arial,sans-serif;font-size:18px;letter-spacing:0;text-transform:none;color:var(--paper);transition:border-color .25s ease}
+textarea.fi{min-height:120px;white-space:pre-wrap;overflow-wrap:anywhere;resize:vertical}
+.fi:focus{border-bottom-color:#D9653B;box-shadow:0 1px 0 #D9653B}
+.c2-send{display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px}
+.btn2{all:unset;box-sizing:border-box;cursor:pointer;display:inline-flex;align-items:center;gap:12px;min-height:52px;padding:0 30px;background:#D9653B;color:#14211B;font-weight:500;font-size:18px;border-radius:999px;transition:transform .25s ease}
+.btn2:hover{transform:translateY(-2px)}
+.btn2:focus-visible{outline:2px solid var(--paper);outline-offset:4px}
+.btn2[disabled]{opacity:.6;pointer-events:none}
+.contact2 .status{font:14px 'DM Sans',Arial,sans-serif;color:#C9D6CE}
+footer{border-top:1px solid var(--line)}
+.sectors h2{font-family:'Jost',sans-serif;font-size:clamp(42px,6vw,76px);line-height:.98;letter-spacing:-.065em;font-weight:600;margin:0}
+@media (max-width:760px){.pov,.contact2{padding:76px 0}.pov-grid,.c2-grid{grid-template-columns:1fr;gap:34px}.pov-copy p:not(.pov-kick),.c2-copy p:not(.pov-kick){font-size:16px}.contact2 .form{grid-template-columns:1fr}.fl,.fl.full,.c2-send{grid-column:1}}
+</style></head>
 <body>
-<div class="page" data-sel="0" style="background: #F4F2EC; color: #14211B; font-family: 'DM Sans', Arial, sans-serif; font-size: 18px; line-height: 1.5">
-
-<header id="top" class="hero" style="position: relative; background: #10291F; color: #F4F2EC; overflow: hidden; display: flex; flex-direction: column; padding-bottom: clamp(72px, 16vw, 240px)">
-<img src="img/hero.jpg" alt="Aerial photograph of circular irrigated fields laid out in a grid" class="kb" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover">
-<div class="glow" aria-hidden="true"></div>
-<svg aria-hidden="true" viewBox="0 0 900 900" fill="none" style="position: absolute; right: 0; bottom: -200px; width: min(900px, 110vw); height: auto"><path class="draw" pathLength="1" d="M0 900 A580 580 0 0 0 580 320" stroke="#E6DED0" stroke-opacity="0.55" stroke-width="1.5"/><circle class="pop" cx="580" cy="320" r="9" fill="#D9653B" style="transform-origin: 580px 320px"/></svg>
-<div style="position: relative; width: 100%; box-sizing: border-box; max-width: 1160px; margin: 0 auto; padding: 20px clamp(20px, 4vw, 32px) 0; display: flex; align-items: center; justify-content: space-between; gap: 16px">
-<a href="#top" style="display: flex; align-items: center; gap: 12px; text-decoration: none; min-height: 44px">
-<svg role="img" aria-label="Arc Growth Ventures mark" width="30" height="30" viewBox="0 0 120 120" fill="none" style="flex: none"><path d="M16 102 A84 84 0 0 0 100 18" stroke="#F4F2EC" stroke-width="10" stroke-linecap="round"/><circle cx="100" cy="16" r="10" fill="#D9653B"/></svg>
-<span style="display: flex; align-items: center; gap: 12px"><span style="font-family: 'Jost', Arial, sans-serif; font-weight: 400; font-size: clamp(19px, 2.3vw, 22px); letter-spacing: 4px; margin-right: -4px; line-height: 1">ARC</span><span aria-hidden="true" style="width: 1px; height: 22px; background: #F4F2EC; opacity: 0.4"></span><span style="display: flex; flex-direction: column; gap: 5px"><span style="font-family: 'Jost', Arial, sans-serif; font-weight: 500; font-size: 10px; letter-spacing: 3px; line-height: 1">GROWTH</span><span style="font-family: 'Jost', Arial, sans-serif; font-size: 10px; letter-spacing: 3px; line-height: 1; color: #E58A63">VENTURES</span></span></span>
-</a>
-<nav aria-label="Main" style="display: flex; align-items: center; gap: 28px; font-size: 16px">
-<a class="nl" href="#ways" style="text-decoration: none; padding: 12px 0">How we work</a>
-<a class="nl" href="#sectors" style="text-decoration: none; padding: 12px 0">Sectors</a>
-<a href="#contact" style="text-decoration: none; padding: 10px 20px; border: 1px solid #A9BFB1; border-radius: 999px; white-space: nowrap">Contact</a>
-</nav>
-</div>
-<div style="position: relative; width: 100%; box-sizing: border-box; max-width: 1160px; margin: 0 auto; padding: clamp(48px, 7vw, 88px) clamp(20px, 4vw, 32px) 0; display: flex; flex-direction: column; gap: 22px">
-<p class="rise d1" style="margin: 0; font-size: 13px; letter-spacing: 3px; text-transform: uppercase; color: #E58A63">Independent thinking. Intelligent execution.</p>
-<h1 class="rise d1" style="margin: 0; font-family: 'Jost', Arial, sans-serif; font-weight: 300; font-size: clamp(40px, 7vw, 92px); line-height: 1.04">Business, Reimagined<br>with Technology</h1>
-<p class="rise d2" style="margin: 0; max-width: 520px; font-size: clamp(17px, 1.7vw, 21px); line-height: 1.6; color: #E6DED0">We build the next version of how businesses work — combining human ambition with AI, robotics and intelligent operations.</p>
-<div class="rise d3" style="padding-top: 6px"><a class="btn" href="#contact" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 30px; background: #D9653B; color: #14211B; font-weight: 500; text-decoration: none; border-radius: 999px">Get in touch<span class="ar" aria-hidden="true">→</span></a></div>
-</div>
-</header>
-
+<div class="progress" aria-hidden="true"></div><div class="toast" role="status" aria-live="polite"></div>
+<div class="wrap"><nav><a class="brand" href="#top"><svg class="brand-mark" aria-label="Arc Growth Ventures mark" role="img" viewBox="0 0 120 120"><path d="M16 102 A84 84 0 0 0 100 18" stroke="#F4F2EC" stroke-linecap="round" stroke-width="10" fill="none"/><circle cx="100" cy="16" r="10" fill="#D9653B"/></svg><span class="brand-name">ARC <span>GROWTH VENTURES</span></span></a><div class="navlinks"><a href="#approach">How we work</a><a href="#sectors">Sectors</a><a href="#contact">Contact</a></div><button class="menu-toggle" aria-expanded="false" aria-label="Open navigation">MENU +</button><a class="navcta mono" href="#contact">Start a conversation ↗</a></nav></div>
 <main>
-<div style="border-bottom: 1px solid rgba(16,41,31,0.18)">
-<div style="max-width: 1160px; margin: 0 auto; padding: 20px clamp(20px, 4vw, 32px); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 24px; font-size: 13px; letter-spacing: 2px; text-transform: uppercase; color: #3B4A42"><span><b style="font-weight: 500; color: #B4491C">01</b>&nbsp; Strategy into systems</span><span aria-hidden="true" style="color: #B4491C">✳</span><span><b style="font-weight: 500; color: #B4491C">02</b>&nbsp; AI-native by design</span><span aria-hidden="true" style="color: #B4491C">✳</span><span><b style="font-weight: 500; color: #B4491C">03</b>&nbsp; Built for the real world</span><span aria-hidden="true" style="color: #B4491C">✳</span><span><b style="font-weight: 500; color: #B4491C">04</b>&nbsp; Outcomes over hype</span></div>
-</div>
+<header class="hero wrap" id="top"><div class="hero-shade"></div><div class="hero-copy"><p class="eyebrow mono">Arc Growth Ventures</p><h1>Business,<br><em>reimagined.</em></h1><p class="hero-sub">Better businesses. Built with technology.</p><a class="action" href="#contact">Let’s talk <span>↗</span></a></div><div class="hero-foot mono"><strong>AI · ROBOTICS · OPERATIONS</strong><span class="scroll">Scroll to explore ↓</span></div></header>
 
-<section id="ways" class="rv" style="max-width: 1160px; margin: 0 auto; padding: clamp(64px, 9vw, 120px) clamp(20px, 4vw, 32px); display: flex; flex-direction: column; gap: clamp(32px, 4vw, 48px)">
-<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 20px 60px">
-<div style="flex: 1 1 460px; display: flex; flex-direction: column; gap: 16px"><p style="margin: 0; font-size: 13px; letter-spacing: 3px; text-transform: uppercase; color: #B4491C">01 / How we work</p><h2 style="margin: 0; font-family: 'Jost', Arial, sans-serif; font-weight: 400; font-size: clamp(34px, 5vw, 60px); line-height: 1.05; color: #10291F">From possibility<br>to performance.</h2></div>
-<p style="flex: 1 1 300px; max-width: 440px; margin: 0; font-size: 17px; line-height: 1.65; color: #3B4A42">We don’t add technology for technology’s sake. We rethink the operating model, then build what makes it work better — from the first idea to day-to-day delivery.</p>
-</div>
-<div style="display: flex; flex-wrap: wrap; gap: 28px 40px">
-<button type="button" class="way w0" data-way="0">
-<span style="font-size: 13px; letter-spacing: 3px; color: #B4491C">01 — CREATE</span>
-<span style="font-family: 'Jost', Arial, sans-serif; font-weight: 400; font-size: clamp(26px, 3.2vw, 38px); line-height: 1.15; color: #10291F">Build a new concept.</span>
-<svg class="wv" aria-hidden="true" viewBox="0 0 480 200" fill="none"><rect width="480" height="200" rx="10" fill="#EAE6DB"/>
-<rect x="40" y="122" width="34" height="34" rx="5" fill="none" stroke="#10291F" stroke-width="1.5" stroke-dasharray="4 4"/><rect x="82" y="122" width="34" height="34" rx="5" fill="#10291F" stroke="#10291F" stroke-width="1.5"/><rect x="124" y="122" width="34" height="34" rx="5" fill="#10291F" stroke="#10291F" stroke-width="1.5"/>
-<rect x="82" y="80" width="34" height="34" rx="5" fill="none" stroke="#10291F" stroke-width="1.5" stroke-dasharray="4 4"/><rect x="124" y="80" width="34" height="34" rx="5" fill="#10291F" stroke="#10291F" stroke-width="1.5"/>
-<rect x="124" y="38" width="34" height="34" rx="5" fill="#D9653B" stroke="#D9653B" stroke-width="1.5"/>
-<path d="M30 166 H168" stroke="#10291F" stroke-width="1.5" stroke-linecap="round"/>
-<path d="M226 100 H262 M254 92 L262 100 L254 108" stroke="#10291F" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M290 166 H444" stroke="#10291F" stroke-width="1.5" stroke-linecap="round"/>
-<path d="M290 152 C340 150 380 122 436 52" stroke="#10291F" stroke-width="1.5" stroke-linecap="round"/>
-<circle cx="436" cy="52" r="16" stroke="#D9653B" stroke-opacity=".35" stroke-width="1.5"/><circle cx="436" cy="52" r="7" fill="#D9653B"/></svg>
-<span style="font-size: clamp(17px, 1.6vw, 19px); line-height: 1.5; color: #3B4A42; padding-top: 12px">From idea to operation — we design and launch a new AI-native business with you, with the technology and operating foundations built in from day one.</span>
-</button>
-<button type="button" class="way w1" data-way="1">
-<span style="font-size: 13px; letter-spacing: 3px; color: #B4491C">02 — TRANSFORM</span>
-<span style="font-family: 'Jost', Arial, sans-serif; font-weight: 400; font-size: clamp(26px, 3.2vw, 38px); line-height: 1.15; color: #10291F">Transform an existing business.</span>
-<svg class="wv" aria-hidden="true" viewBox="0 0 480 200" fill="none"><rect width="480" height="200" rx="10" fill="#EAE6DB"/>
-<rect x="40" y="38" width="34" height="34" rx="5" fill="none" stroke="#10291F" stroke-width="1.5"/><rect x="82" y="38" width="34" height="34" rx="5" fill="#D9653B" stroke="#D9653B" stroke-width="1.5"/><rect x="124" y="38" width="34" height="34" rx="5" fill="none" stroke="#10291F" stroke-width="1.5"/><rect x="166" y="38" width="34" height="34" rx="5" fill="none" stroke="#10291F" stroke-width="1.5"/><rect x="40" y="80" width="34" height="34" rx="5" fill="none" stroke="#10291F" stroke-width="1.5"/><rect x="82" y="80" width="34" height="34" rx="5" fill="none" stroke="#10291F" stroke-width="1.5"/><rect x="124" y="80" width="34" height="34" rx="5" fill="none" stroke="#10291F" stroke-width="1.5"/><rect x="166" y="80" width="34" height="34" rx="5" fill="#D9653B" stroke="#D9653B" stroke-width="1.5"/><rect x="40" y="122" width="34" height="34" rx="5" fill="#D9653B" stroke="#D9653B" stroke-width="1.5"/><rect x="82" y="122" width="34" height="34" rx="5" fill="none" stroke="#10291F" stroke-width="1.5"/><rect x="124" y="122" width="34" height="34" rx="5" fill="none" stroke="#10291F" stroke-width="1.5"/><rect x="166" y="122" width="34" height="34" rx="5" fill="none" stroke="#10291F" stroke-width="1.5"/>
-<path d="M226 100 H262 M254 92 L262 100 L254 108" stroke="#10291F" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M290 160 H444" stroke="#10291F" stroke-width="1.5" stroke-linecap="round"/>
-<path d="M290 148 C340 146 380 120 436 52" stroke="#10291F" stroke-width="1.5" stroke-linecap="round"/>
-<path d="M290 148 C350 148 400 144 436 138" stroke="#10291F" stroke-opacity=".35" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="4 4"/>
-<circle cx="436" cy="52" r="16" stroke="#D9653B" stroke-opacity=".35" stroke-width="1.5"/><circle cx="436" cy="52" r="7" fill="#D9653B"/></svg>
-<span style="font-size: clamp(17px, 1.6vw, 19px); line-height: 1.5; color: #3B4A42; padding-top: 12px">We find opportunities inside your current operations, then deliver the change that unlocks business value and creates a stronger way forward.</span>
-</button>
-</div>
-</section>
-
-<section id="sectors" class="rv" style="background: #10291F; color: #F4F2EC">
-<div style="max-width: 1160px; margin: 0 auto; padding: clamp(64px, 9vw, 120px) clamp(20px, 4vw, 32px); display: flex; flex-direction: column; gap: clamp(32px, 4vw, 48px); gap: clamp(28px, 4vw, 44px)">
-<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 20px 60px">
-<div style="flex: 1 1 460px; display: flex; flex-direction: column; gap: 16px"><p style="margin: 0; font-size: 13px; letter-spacing: 3px; text-transform: uppercase; color: #E58A63">02 / Where we work</p><h2 style="margin: 0; font-family: 'Jost', Arial, sans-serif; font-weight: 400; font-size: clamp(34px, 5vw, 60px); line-height: 1.05; color: #F4F2EC">Real-world sectors.<br>Radical new potential.</h2></div>
-<p style="flex: 1 1 300px; max-width: 440px; margin: 0; font-size: 17px; line-height: 1.65; color: #C9D6CE">We look for the leverage points where technology can change the economics of an operation.</p>
-</div>
-<ul class="tiles">
-<li class="tile"><img src="img/agri4.jpg" alt="Terraced green fields seen from above" loading="lazy"><span>Food &amp; Agriculture</span></li>
-<li class="tile"><img src="img/sports4.jpg" alt="A floodlit football stadium at night, seen from above" loading="lazy"><span>Sports</span></li>
-<li class="tile"><img src="img/media7.jpg" alt="A camera on a tripod filming an interview outdoors" loading="lazy"><span>Media</span></li>
-<li class="tile"><img src="img/property5.jpg" alt="A modern glass-fronted condominium building against a blue sky" loading="lazy"><span>Real Estate</span></li>
-<li class="tile"><img src="img/manufacturing5.jpg" alt="A robotic arm working beside a conveyor line in a factory" loading="lazy"><span>Manufacturing</span></li>
-<li class="tile"><img src="img/services4.jpg" alt="Office floors lit at night, people at work behind glass" loading="lazy"><span>Business Services</span></li>
-<li class="tile"><img src="img/facilities4.jpg" alt="A car park seen from above with detection boxes drawn over one zone" loading="lazy"><span>Facilities</span></li>
-<li class="tile more"><a href="#contact">Yours next.<span class="ar" aria-hidden="true">→</span></a></li>
-</ul>
-</div>
-</section>
-
-<section class="rv" style="max-width: 1160px; margin: 0 auto; padding: clamp(64px, 9vw, 120px) clamp(20px, 4vw, 32px); display: flex; flex-direction: column; gap: clamp(32px, 4vw, 48px)">
-<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 36px 72px">
-<div style="flex: 1 1 320px; max-width: 460px"><svg aria-hidden="true" viewBox="0 0 400 400" fill="none" style="width: 100%; height: auto; display: block"><rect width="400" height="400" rx="10" fill="#EAE6DB"/>
+<section class="section wrap reveal" id="approach"><div class="section-head"><div><p class="kicker mono">01 / How we work</p><h2>From possibility<br>to performance.</h2></div><p class="intro">We don’t add technology for technology’s sake. We rethink the operating model, then build what makes it work better — from the first idea to day-to-day delivery.</p></div><div class="methods"><article class="method"><span class="num">01 — CREATE</span><span class="arrow">↗</span><h3>Build a new concept.</h3><p>From first idea to launch.</p></article><article class="method"><span class="num">02 — TRANSFORM</span><span class="arrow">↗</span><h3>Transform an existing business.</h3><p>Find the opportunity. Make it real.</p></article></div></section>
+<section class="sectors reveal" id="sectors"><div class="wrap"><div class="sector-top"><div><p class="kicker mono">02 / Where we work</p><h2>Where next?</h2></div></div><div class="sector-grid"><div class="sector"><span class="n">01 / FOOD SYSTEMS</span><strong>Food &amp; Agriculture</strong><span class="sector-detail">Smarter production, resilient supply chains and technology-enabled food systems.</span></div><div class="sector"><span class="n">02 / PERFORMANCE</span><strong>Sports</strong><span class="sector-detail">Better performance, fan experiences and connected sports operations.</span></div><div class="sector"><span class="n">03 / CULTURE</span><strong>Media</strong><span class="sector-detail">New creative workflows, intelligent content operations and audience insight.</span></div><div class="sector"><span class="n">04 / PLACES</span><strong>Real Estate</strong><span class="sector-detail">More intelligent buildings, assets and property operations.</span></div><div class="sector"><span class="n">05 / INDUSTRY</span><strong>Manufacturing</strong><span class="sector-detail">Connected production, automation and operational visibility.</span></div><div class="sector"><span class="n">06 / OPERATIONS</span><strong>Business Services</strong><span class="sector-detail">Redesigned service delivery with AI embedded into the workflow.</span></div><div class="sector"><span class="n">07 / INFRASTRUCTURE</span><strong>Facilities</strong><span class="sector-detail">Proactive maintenance, robotics and smarter facility management.</span></div><a class="sector" href="#contact" style="background:#10291F;color:#F4F2EC"><span class="n" style="color:#D9653B">08 / YOUR MOVE</span><strong>Yours next.</strong></a></div></div></section>
+<section class="pov reveal"><div class="wrap pov-grid"><div class="pov-art"><svg aria-hidden="true" viewBox="0 0 400 400" fill="none"><rect width="400" height="400" rx="10" fill="#E6E2D6"/>
 <circle cx="200" cy="200" r="50" stroke="#10291F" stroke-opacity=".28" stroke-width="1.5"/><circle cx="200" cy="200" r="92" stroke="#10291F" stroke-opacity=".28" stroke-width="1.5"/><circle cx="200" cy="200" r="134" stroke="#10291F" stroke-opacity=".28" stroke-width="1.5"/><circle cx="200" cy="200" r="176" stroke="#10291F" stroke-opacity=".28" stroke-width="1.5"/>
 <path d="M75.6 324.4 A176 176 0 0 0 324.4 75.6" stroke="#10291F" stroke-width="2" stroke-linecap="round" transform="rotate(-90 200 200)"/>
 <circle cx="200" cy="200" r="6" fill="#10291F"/>
-<circle cx="324.4" cy="75.6" r="20" stroke="#D9653B" stroke-opacity=".35" stroke-width="1.5"/><circle cx="324.4" cy="75.6" r="9" fill="#D9653B"/></svg></div>
-<div style="flex: 1 1 380px; display: flex; flex-direction: column; gap: 20px">
-<p style="margin: 0; font-size: 13px; letter-spacing: 3px; text-transform: uppercase; color: #B4491C">03 / The Arc point of view</p>
-<h2 style="margin: 0; font-family: 'Jost', Arial, sans-serif; font-weight: 400; font-size: clamp(34px, 5vw, 60px); line-height: 1.05; color: #10291F">The future isn’t a slide deck. It’s an operating reality.</h2>
-<p style="margin: 0; font-size: 17px; line-height: 1.75; color: #3B4A42">AI and robotics are changing what’s possible. The opportunity is not simply to adopt new tools — it’s to rethink the work itself, connect the moving parts and turn better ideas into better operations.</p>
-<p style="margin: 0; font-size: 17px; line-height: 1.75; color: #3B4A42">That’s where we work: at the intersection of business design, emerging technology and execution.</p>
-</div>
-</div>
-</section>
-
-<section id="contact" style="background: #10291F; color: #F4F2EC">
-<div class="rv" style="max-width: 1160px; margin: 0 auto; padding: clamp(64px, 9vw, 120px) clamp(20px, 4vw, 32px); display: flex; flex-direction: column; gap: clamp(32px, 4vw, 48px)">
-<div style="display: flex; flex-wrap: wrap; gap: 40px 80px">
-<div style="flex: 1 1 320px; display: flex; flex-direction: column; gap: 20px">
-<p style="margin: 0; font-size: 13px; letter-spacing: 3px; text-transform: uppercase; color: #E58A63">04 / Your next chapter</p>
-<h2 style="margin: 0; font-family: 'Jost', Arial, sans-serif; font-weight: 400; font-size: clamp(44px, 7vw, 88px); line-height: 0.98; color: #F4F2EC">Let’s<br>reimagine<br>yours.</h2>
-<p style="margin: 0; max-width: 380px; font-size: 17px; line-height: 1.65; color: #C9D6CE">Have a business to build, an operation to rethink, or a challenge worth solving? Start the conversation.</p>
-<p class="cs" role="status" aria-live="polite" style="margin: 0; font-size: 16px; color: #A9BFB1">Or email directly: <a href="mailto:contact@arcgv.com" target="_blank" rel="noopener" style="color: #F4F2EC; text-underline-offset: 4px">contact@arcgv.com</a></p>
-</div>
-<form class="cf" action="https://formsubmit.co/contact@arcgv.com" method="POST" style="flex: 1 1 380px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 24px 32px; align-content: start">
-<input type="hidden" name="_subject" value="New enquiry from arcgv.com">
-<input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0">
-<label class="fl"><span>Your name</span><input class="fi" type="text" name="name" autocomplete="name" required></label>
-<label class="fl"><span>Email address</span><input class="fi" type="email" name="email" autocomplete="email" required></label>
-<label class="fl" style="grid-column: 1 / -1"><span>Phone (optional)</span><input class="fi" type="tel" name="phone" autocomplete="tel"></label>
-<label class="fl" style="grid-column: 1 / -1"><span>What are you thinking about?</span><textarea class="fi" name="message" rows="4" required></textarea></label>
-<div style="grid-column: 1 / -1"><button type="submit" class="btn" style="all: unset; box-sizing: border-box; cursor: pointer; display: inline-flex; align-items: center; min-height: 52px; padding: 0 30px; background: #D9653B; color: #14211B; font-weight: 500; border-radius: 999px">Send your message<span class="ar" aria-hidden="true">→</span></button></div>
-</form>
-</div>
-</div>
-</section>
-</main>
-
-<footer>
-<div style="max-width: 1160px; margin: 0 auto; padding: 28px clamp(20px, 4vw, 32px) 36px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 32px; font-size: 15px; color: #56635B">
-<p style="margin: 0">© 2026 Arc Growth Ventures</p>
-<p style="margin: 0">Business, reimagined with technology.</p>
-<a href="#top" style="text-decoration: none; padding: 4px 0">Back to top ↑</a>
-</div>
-</footer>
-
-</div>
+<circle cx="324.4" cy="75.6" r="20" stroke="#D9653B" stroke-opacity=".35" stroke-width="1.5"/><circle cx="324.4" cy="75.6" r="9" fill="#D9653B"/></svg></div><div class="pov-copy"><p class="pov-kick">03 / The Arc point of view</p><h2>The future isn’t a slide deck. It’s an operating reality.</h2><p>AI and robotics are changing what’s possible. The opportunity isn’t just new tools — it’s rethinking the work itself and turning better ideas into better operations.</p><p>That’s where we work: where business design, emerging technology and execution meet.</p></div></div></section>
+<section class="contact2 reveal" id="contact"><div class="wrap c2-grid"><div class="c2-copy"><p class="pov-kick" style="color:#E58A63">04 / Your next chapter</p><h2>Let’s<br>reimagine<br>yours.</h2><p>Have a business to build or an operation to rethink? Start the conversation.</p><p class="c2-mail">Or email directly: <a href="mailto:contact@arcgv.com">contact@arcgv.com</a></p></div><form class="form" action="https://formsubmit.co/contact@arcgv.com" method="POST"><input type="hidden" name="_subject" value="New enquiry from arcgv.com"><input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off"><label class="fl"><span>Your name</span><input class="fi" name="name" autocomplete="name" required></label><label class="fl"><span>Email address</span><input class="fi" type="email" name="email" autocomplete="email" required></label><label class="fl full"><span>Phone (optional)</span><input class="fi" type="tel" name="phone" autocomplete="tel"></label><label class="fl full"><span>What are you thinking about?</span><textarea class="fi" name="message" rows="4" required></textarea></label><div class="c2-send"><button class="btn2" type="submit">Send your message <span>→</span></button><div class="status" role="status" aria-live="polite"></div></div></form></div></section>
+</main><footer class="wrap"><span>© 2026 ARC GROWTH VENTURES</span><span>BUSINESS, REIMAGINED WITH TECHNOLOGY.</span><a href="#top">BACK TO TOP ↑</a></footer>
 <script>
-(function(){var r=document.querySelector('.page'); if(r){ r.querySelectorAll('[data-way]').forEach(function(b){var f=function(){r.setAttribute('data-sel',b.getAttribute('data-way'));}; b.addEventListener('click',f); b.addEventListener('mouseenter',f); b.addEventListener('focus',f);}); var ok=!window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-if(ok && 'IntersectionObserver' in window){ r.classList.add('js'); var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in'); io.unobserve(e.target);}});},{threshold:0.15}); r.querySelectorAll('.rv').forEach(function(n){io.observe(n);}); }
-var h=r.querySelector('.hero'); if(h && ok){ h.addEventListener('pointermove',function(e){var b=h.getBoundingClientRect(); h.style.setProperty('--mx',(e.clientX-b.left)+'px'); h.style.setProperty('--my',(e.clientY-b.top)+'px');}); }
-var f=r.querySelector('.cf'); if(f){ f.addEventListener('submit',function(e){ e.preventDefault(); var st=r.querySelector('.cs'); var d={}; new FormData(f).forEach(function(v,k){d[k]=v;}); if(d._honey){return;} f.setAttribute('data-busy','1'); st.textContent='Sending…';
-var fail=function(){ f.removeAttribute('data-busy'); st.textContent='That did not send. Please email contact@arcgv.com.'; };
-try{ fetch('https://formsubmit.co/ajax/contact@arcgv.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(d)}).then(function(x){ if(!x.ok){throw 0;} return x.json(); }).then(function(){ f.removeAttribute('data-busy'); f.reset(); st.textContent='Thank you. We will be in touch shortly.'; }).catch(fail); }catch(err){ fail(); } }); } }})();
-</script>
-</body>
-</html>
+(function(){
+
+const form=document.querySelector('.form'),status=form.querySelector('.status'),toast=document.querySelector('.toast');
+// Scroll progress and active section navigation.
+const progress=document.querySelector('.progress'),navLinks=[...document.querySelectorAll('.navlinks a')];
+const updateScroll=()=>{const max=document.documentElement.scrollHeight-innerHeight;progress.style.width=(max>0?scrollY/max*100:0)+'%'};
+addEventListener('scroll',updateScroll,{passive:true});updateScroll();
+const sectionObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){navLinks.forEach(a=>a.toggleAttribute('aria-current',a.getAttribute('href')==='#'+entry.target.id))}}),{rootMargin:'-35% 0px -55% 0px'});
+document.querySelectorAll('main section[id]').forEach(s=>sectionObserver.observe(s));
+// Reveal sections as they enter view.
+const revealObserver=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in-view');revealObserver.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>revealObserver.observe(el));
+// Responsive navigation.
+const menu=document.querySelector('.menu-toggle'),links=document.querySelector('.navlinks');
+menu.addEventListener('click',()=>{const open=links.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));menu.textContent=open?'CLOSE −':'MENU +'});
+links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{links.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.textContent='MENU +'}));
+// Hero responds subtly to pointer movement; reduced-motion users get a static composition.
+const hero=document.querySelector('.hero');
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches){hero.addEventListener('pointermove',e=>{const r=hero.getBoundingClientRect();hero.style.setProperty('--mx',(e.clientX-r.left)+'px');hero.style.setProperty('--my',(e.clientY-r.top)+'px')});hero.addEventListener('pointerleave',()=>{hero.style.setProperty('--mx','50%');hero.style.setProperty('--my','50%')});}
+// Sector tiles expand on click/tap and keyboard.
+document.querySelectorAll('.sector:not(a)').forEach(tile=>{tile.setAttribute('role','button');tile.setAttribute('tabindex','0');tile.setAttribute('aria-expanded','false');const toggle=()=>{const open=tile.classList.toggle('is-open');tile.setAttribute('aria-expanded',String(open))};tile.addEventListener('click',toggle);tile.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();toggle()}})});
+// Gentle pointer tilt on the orbital artwork.
+const art=document.querySelector('.pov-art');art.addEventListener('pointermove',e=>{const r=art.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;art.style.transform=`perspective(700px) rotateY(${x*4}deg) rotateX(${-y*4}deg)`});art.addEventListener('pointerleave',()=>{art.style.transform=''});
+// Contact form uses FormSubmit's AJAX endpoint and provides clear feedback.
+form.addEventListener('submit',async e=>{e.preventDefault();if(form.querySelector('[name="_honey"]').value)return;if(!form.reportValidity())return;const button=form.querySelector('button');button.disabled=true;button.querySelector('span').textContent='…';status.textContent='Sending your message…';const data=Object.fromEntries(new FormData(form));try{const r=await fetch('https://formsubmit.co/ajax/contact@arcgv.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(data)});if(!r.ok)throw Error();form.reset();status.textContent='Thank you — your message has been sent.';toast.textContent='Message sent. We’ll be in touch.';toast.classList.add('show');setTimeout(()=>toast.classList.remove('show'),4200)}catch{status.textContent='Could not send right now. Please email contact@arcgv.com.'}finally{button.disabled=false;button.querySelector('span').textContent='↗'}});
+
+})();
+</script></body></html>
