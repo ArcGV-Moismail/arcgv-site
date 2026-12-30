@@ -31,7 +31,7 @@ html{scroll-behavior:smooth}
 .pop{animation:pop .6s 2.7s both}
 @keyframes pop{from{opacity:0; transform:scale(0)}to{opacity:1; transform:scale(1)}}
 .glow{position:absolute; left:var(--mx,72%); top:var(--my,38%); width:560px; height:560px; margin:-280px 0 0 -280px; border-radius:50%; background:radial-gradient(circle, rgba(217,101,59,.30), rgba(217,101,59,0) 66%); mix-blend-mode:screen; pointer-events:none; transition:left .35s ease-out, top .35s ease-out}
-.way{all:unset; box-sizing:border-box; cursor:pointer; flex:1 1 240px; border-top:1px solid #10291F; padding-top:24px; display:flex; flex-direction:column; gap:8px; position:relative; opacity:.62; transition:opacity .35s ease}
+.way{all:unset; box-sizing:border-box; cursor:pointer; flex:1 1 300px; border-top:1px solid #10291F; padding-top:24px; display:flex; flex-direction:column; gap:8px; position:relative; opacity:.85; transition:opacity .35s ease}
 .way::before{content:""; position:absolute; left:0; top:-2px; height:3px; width:0; background:#D9653B; transition:width .45s cubic-bezier(.2,.7,.2,1)}
 .way:focus-visible{outline:2px solid #B4491C; outline-offset:6px}
 [data-sel="0"] .w0,[data-sel="1"] .w1,[data-sel="2"] .w2{opacity:1}
@@ -106,17 +106,13 @@ textarea.fi{min-height:120px; white-space:pre-wrap; overflow-wrap:anywhere; resi
 <button type="button" class="way w0" data-way="0">
 <span style="font-family: 'Jost', Arial, sans-serif; font-size: 16px; letter-spacing: 3px; color: #B4491C">01</span>
 <span style="font-family: 'Jost', Arial, sans-serif; font-weight: 400; font-size: clamp(26px, 3.2vw, 38px); line-height: 1.15; color: #10291F">Build a New Concept</span>
-<span style="font-size: 17px; color: #3B4A42">From idea to operation.</span>
+<span style="font-size: clamp(17px, 1.6vw, 19px); line-height: 1.5; color: #3B4A42; padding-top: 6px">From idea to operation - We design and launch a new ‘AI-Native’ business with you.</span>
 </button>
 <button type="button" class="way w1" data-way="1">
 <span style="font-family: 'Jost', Arial, sans-serif; font-size: 16px; letter-spacing: 3px; color: #B4491C">02</span>
 <span style="font-family: 'Jost', Arial, sans-serif; font-weight: 400; font-size: clamp(26px, 3.2vw, 38px); line-height: 1.15; color: #10291F">Transform an Existing Business</span>
-<span style="font-size: 17px; color: #3B4A42"></span>
+<span style="font-size: clamp(17px, 1.6vw, 19px); line-height: 1.5; color: #3B4A42; padding-top: 6px">We find opportunities within your current operations, and deliver the change to unlock business value.</span>
 </button>
-</div>
-<div aria-live="polite" style="min-height: 96px; max-width: 760px; font-size: clamp(18px, 2vw, 22px); line-height: 1.5; color: #14211B">
-<p class="det t0" style="margin: 0">We design and launch a new ‘AI-Native’ business with you.</p>
-<p class="det t1" style="margin: 0">We find opportunities within your current operations, and deliver the change to unlock business value.</p>
 </div>
 </section>
 
@@ -126,7 +122,7 @@ textarea.fi{min-height:120px; white-space:pre-wrap; overflow-wrap:anywhere; resi
 <ul class="tiles">
 <li class="tile"><img src="img/agri4.jpg" alt="Terraced green fields seen from above" loading="lazy"><span>Food &amp; Agriculture</span></li>
 <li class="tile"><img src="img/sports4.jpg" alt="A floodlit football stadium at night, seen from above" loading="lazy"><span>Sports</span></li>
-<li class="tile"><img src="img/media6.jpg" alt="An animator drawing on a pen display in a bright studio" loading="lazy"><span>Media</span></li>
+<li class="tile"><img src="img/media7.jpg" alt="A camera on a tripod filming an interview outdoors" loading="lazy"><span>Media</span></li>
 <li class="tile"><img src="img/property5.jpg" alt="A modern glass-fronted condominium building against a blue sky" loading="lazy"><span>Real Estate</span></li>
 <li class="tile"><img src="img/manufacturing5.jpg" alt="A robotic arm working beside a conveyor line in a factory" loading="lazy"><span>Manufacturing</span></li>
 <li class="tile"><img src="img/services4.jpg" alt="Office floors lit at night, people at work behind glass" loading="lazy"><span>Business Services</span></li>
@@ -159,7 +155,7 @@ textarea.fi{min-height:120px; white-space:pre-wrap; overflow-wrap:anywhere; resi
 <div style="max-width: 1160px; margin: 0 auto; padding: 28px clamp(20px, 4vw, 32px) 36px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 32px; font-size: 15px; color: #56635B">
 <p style="margin: 0">© 2026 Arc Growth Ventures · United Arab Emirates</p>
 <p style="margin: 0">Business, reimagined with technology.</p>
-<p style="margin: 0; flex-basis: 100%; font-size: 13px">Photographs via Unsplash: Sebastian Schuster, Ivan Bandura, Mark mc neill, TourBox, Luke van Zyl, Simon Kadula, Mike Kononov, Filip Filkovic Philatz.</p>
+<p style="margin: 0; flex-basis: 100%; font-size: 13px">Photographs via Unsplash: Sebastian Schuster, Ivan Bandura, Mark mc neill, Esteban Benites, Luke van Zyl, Simon Kadula, Mike Kononov, Filip Filkovic Philatz.</p>
 </div>
 </footer>
 
